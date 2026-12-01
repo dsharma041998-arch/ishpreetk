@@ -55,3 +55,10 @@ ishpreet-portfolio/
 - No photograph has been fabricated. The portrait is a designed placeholder.
 - No performance metrics, awards, certifications, proficiency levels, or employer outcomes have been invented.
 - Power BI, Tableau, SQL and Advanced Excel Analytics are shown as learning goals, not established expertise.
+
+
+## Certifications & Professional Learning
+
+The portfolio now includes 18 distinct course-completion records from LinkedIn Learning and Ernst & Young Associates LLP, grouped across Business Analysis, Data & Analytics, and Digital & AI. The website lists the issuing organisation, completion date, and skills covered. Duplicate copies of Python Data Analysis and Information & Media Literacy were consolidated.
+
+The original certificate PDFs and preview images are included in the companion updated project archive supplied with this change.
