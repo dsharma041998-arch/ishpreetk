@@ -13,7 +13,7 @@ import {
   BarChart, Bar, PieChart, Pie, Cell
 } from "recharts";
 
-const nav = ["About", "Experience", "Expertise", "Journey", "Analytics Lab", "Projects", "Contact"];
+const nav = ["About", "Experience", "Expertise", "Journey", "Analytics Lab", "Projects", "Certificates", "Contact"];
 const skills = {
   "Customer experience": ["Customer Experience Management", "Customer Relationship Management", "Customer Satisfaction", "Premium Client Servicing", "Customer Journey Understanding", "Complaint Handling", "Service Quality Management", "Customer Retention Fundamentals"],
   "Travel & operations": ["Travel Operations", "Reservation Management", "Itinerary Management", "Cancellation Management", "Special Assistance Coordination", "Travel Partner Coordination", "End-to-End Case Management", "Policy & Compliance Awareness"],
@@ -46,6 +46,28 @@ const caseStudies = [
   { n: "03", type: "BUSINESS ANALYTICS", title: "Understanding customer segments", desc: "A sample-data demonstration of how customer needs and request patterns can be grouped for better service planning.", tags: ["Segmentation", "Sample dataset", "Insights"], detail: "Business problem: a single service approach may not suit every customer need. Approach: use a clearly labelled synthetic dataset, explore request types and preferences, and create illustrative segments. Recommendations would be validated against real data before operational use." },
   { n: "04", type: "BUSINESS INTELLIGENCE", title: "A service performance dashboard", desc: "An interactive sample dashboard that brings operational indicators into one decision-making view.", tags: ["KPI design", "Dashboard", "Visualisation"], detail: "Business problem: service teams need a concise view of workload, status and trends. Approach: define example KPIs, model fictional monthly data, visualise trends and segment case mix. All figures in this portfolio dashboard are fictional demonstrations." },
   { n: "05", type: "PROCESS IMPROVEMENT", title: "Small process changes, better service flow", desc: "Exploring how process analysis can reduce unnecessary steps and improve clarity across service operations.", tags: ["Process analysis", "Root cause", "Efficiency"], detail: "Business problem: unclear ownership and repeated handoffs can slow service delivery. Approach: document steps, identify non-value-adding activity, examine root causes and recommend practical changes with measures to monitor. No quantified business impact is claimed." }
+];
+
+
+const certificates = [
+  { title: "Business Analysis Foundations: Strategy Analysis", issuer: "LinkedIn Learning", date: "10 Oct 2026", category: "Business Analysis", skills: ["Strategic Analysis", "Business Analysis"] },
+  { title: "Requirements Elicitation for Business Analysis: Stakeholder Conversations", issuer: "LinkedIn Learning", date: "10 Oct 2026", category: "Business Analysis", skills: ["Requirements Gathering", "Business Analysis", "Stakeholder Engagement"] },
+  { title: "Excel Essential Training (Microsoft 365)", issuer: "LinkedIn Learning", date: "10 Oct 2026", category: "Data & Analytics", skills: ["Microsoft Excel", "Microsoft Copilot"] },
+  { title: "Excel 2016: Advanced Formulas and Functions", issuer: "LinkedIn Learning", date: "11 Oct 2026", category: "Data & Analytics", skills: ["Microsoft Excel"] },
+  { title: "Statistics Foundations 1: The Basics", issuer: "LinkedIn Learning", date: "10 Oct 2026", category: "Data & Analytics", skills: ["Statistics"] },
+  { title: "Power BI Essential Training", issuer: "LinkedIn Learning", date: "11 Oct 2026", category: "Data & Analytics", skills: ["Business Intelligence", "Microsoft Power BI"] },
+  { title: "Power BI Data Visualization and Dashboard Tips, Tricks, and Techniques", issuer: "LinkedIn Learning", date: "12 Oct 2026", category: "Data & Analytics", skills: ["Dashboards", "Data Visualization", "Microsoft Power BI"] },
+  { title: "Introduction to Python: Learn How to Program Today with Python by Pearson", issuer: "LinkedIn Learning", date: "12 Oct 2026", category: "Data & Analytics", skills: ["Programming", "Python"] },
+  { title: "Python Data Analysis", issuer: "LinkedIn Learning", date: "12 Oct 2026", category: "Data & Analytics", skills: ["Data Analysis", "Statistical Data Analysis", "Python"] },
+  { title: "Information & Media Literacy", issuer: "Ernst & Young Associates LLP", date: "29 Nov 2026", category: "Digital & AI", skills: ["Information Literacy", "Media Literacy"] },
+  { title: "AI Powered Cybersecurity", issuer: "Ernst & Young Associates LLP", date: "28 Nov 2026", category: "Digital & AI", skills: ["AI Awareness", "Cybersecurity"] },
+  { title: "Design Thinking & UX/UI Fundamentals", issuer: "Ernst & Young Associates LLP", date: "29 Nov 2026", category: "Digital & AI", skills: ["Design Thinking", "UX/UI Fundamentals"] },
+  { title: "Agentic AI", issuer: "Ernst & Young Associates LLP", date: "29 Nov 2026", category: "Digital & AI", skills: ["Agentic AI"] },
+  { title: "AI in Creativity", issuer: "Ernst & Young Associates LLP", date: "28 Nov 2026", category: "Digital & AI", skills: ["AI Creativity"] },
+  { title: "AI for Productivity", issuer: "Ernst & Young Associates LLP", date: "27 Nov 2026", category: "Digital & AI", skills: ["AI Productivity"] },
+  { title: "Prompt Engineering for Study and Work", issuer: "Ernst & Young Associates LLP", date: "27 Nov 2026", category: "Digital & AI", skills: ["Prompt Engineering"] },
+  { title: "AI in Spreadsheets", issuer: "Ernst & Young Associates LLP", date: "27 Nov 2026", category: "Digital & AI", skills: ["AI in Spreadsheets"] },
+  { title: "Responsible AI and Ethics", issuer: "Ernst & Young Associates LLP", date: "30 Nov 2026", category: "Digital & AI", skills: ["Responsible AI", "AI Ethics"] }
 ];
 
 function SectionLabel({ children }: { children: React.ReactNode }) {
@@ -205,9 +227,16 @@ export default function Home() {
         <div className="project-disclaimer"><Sparkles size={16}/><p>These are proposed portfolio explorations, not confirmed completed client projects. Any future findings, datasets or tool claims will be added only when genuinely completed and validated.</p></div>
       </section>
 
+
+      <section className="certificates-section" id="certificates"><div className="section-wrap section-pad"><SectionLabel>07 / CERTIFICATIONS & LEARNING</SectionLabel>
+        <div className="section-heading-row"><div><h2>Learning that<br/><span className="serif-italic">keeps moving.</span></h2></div><div className="section-aside"><p>Course completions across business analysis, data analytics, productivity tools and emerging technologies.</p><span className="certificate-count">18 CERTIFICATES · 2 ISSUERS</span></div></div>
+        <div className="certificate-list">{certificates.map((c,i)=><article className="certificate-list-card" key={c.title}><span className="certificate-list-number">{String(i+1).padStart(2,"0")}</span><div className="certificate-list-main"><span>{c.category.toUpperCase()} · {c.issuer.toUpperCase()}</span><h3>{c.title}</h3><div className="certificate-list-skills">{c.skills.map(skill=><b key={skill}>{skill}</b>)}</div></div><time>{c.date}</time></article>)}</div>
+        <p className="certificate-note"><CheckCircle2 size={15}/> Certificate titles, issuers, dates and covered skills are transcribed from the uploaded certificates. Duplicate copies were consolidated.</p>
+      </div></section>
+
       <section className="languages-band"><div className="section-wrap languages-inner"><div><span>COMMUNICATION</span><h3>Connecting across<br/><i>cultures and contexts.</i></h3></div><div className="language-items">{["English","Hindi","Punjabi"].map((l,i)=><div key={l}><span>0{i+1}</span><b>{l}</b><ArrowUpRight size={16}/></div>)}</div></div></section>
 
-      <section className="contact-section" id="contact"><div className="section-wrap section-pad"><SectionLabel>07 / CONTACT</SectionLabel><div className="contact-heading"><h2>Let’s create better<br/><span className="serif-italic">experiences together.</span></h2><p>Interested in customer experience, business analytics, operations, or meaningful business opportunities? Let’s connect.</p></div>
+      <section className="contact-section" id="contact"><div className="section-wrap section-pad"><SectionLabel>08 / CONTACT</SectionLabel><div className="contact-heading"><h2>Let’s create better<br/><span className="serif-italic">experiences together.</span></h2><p>Interested in customer experience, business analytics, operations, or meaningful business opportunities? Let’s connect.</p></div>
         <div className="contact-grid"><div className="contact-info"><a href="mailto:ishpreetk27@gmail.com" className="contact-line"><span><Mail/></span><div><small>EMAIL</small><b>ishpreetk27@gmail.com</b></div><ArrowUpRight/></a><a href="tel:+917527894217" className="contact-line"><span><Phone/></span><div><small>PHONE</small><b>+91 7527894217</b></div><ArrowUpRight/></a><div className="contact-line"><span><MapPin/></span><div><small>LOCATION</small><b>Jalandhar, Punjab, India</b></div></div><div className="social-placeholder"><Linkedin size={18}/><div><b>LinkedIn profile</b><small>Add verified profile URL to activate</small></div><span className="coming-soon">LINK PENDING</span></div><div className="cv-note"><Download size={17}/><p>CV download<br/><span>Add Ishpreet’s approved CV PDF to <code>public/</code> as <code>ishpreet-kaur-cv.pdf</code> to activate.</span></p></div></div>
           <form className="contact-form" onSubmit={submitContact}><div className="form-head"><div><span>START A CONVERSATION</span><h3>Send a message</h3></div><MessageCircle/></div><div className="form-row"><label>FULL NAME<input value={form.name} onChange={e=>setForm({...form,name:e.target.value})} placeholder="Your name" required/></label><label>EMAIL ADDRESS<input type="email" value={form.email} onChange={e=>setForm({...form,email:e.target.value})} placeholder="you@example.com" required/></label></div><label>SUBJECT<input value={form.subject} onChange={e=>setForm({...form,subject:e.target.value})} placeholder="What would you like to discuss?" required/></label><label>MESSAGE<textarea value={form.message} onChange={e=>setForm({...form,message:e.target.value})} placeholder="Write your message..." rows={4} required/></label>{formError&&<p className="form-error">{formError}</p>}{sent&&<p className="form-success">Your email app should open with the message prepared. If it doesn’t, email Ishpreet directly.</p>}<button className="button button-primary submit-button" type="submit">Prepare email <Send size={16}/></button><small className="form-footnote">This form uses your email application as a fallback. No message is stored on a server.</small></form>
         </div>
