@@ -67,7 +67,9 @@ const certificates = [
   { title: "AI for Productivity", issuer: "Ernst & Young Associates LLP", date: "27 Nov 2026", category: "Digital & AI", skills: ["AI Productivity"] },
   { title: "Prompt Engineering for Study and Work", issuer: "Ernst & Young Associates LLP", date: "27 Nov 2026", category: "Digital & AI", skills: ["Prompt Engineering"] },
   { title: "AI in Spreadsheets", issuer: "Ernst & Young Associates LLP", date: "27 Nov 2026", category: "Digital & AI", skills: ["AI in Spreadsheets"] },
-  { title: "Responsible AI and Ethics", issuer: "Ernst & Young Associates LLP", date: "30 Nov 2026", category: "Digital & AI", skills: ["Responsible AI", "AI Ethics"] }
+  { title: "Responsible AI and Ethics", issuer: "Ernst & Young Associates LLP", date: "30 Nov 2026", category: "Digital & AI", skills: ["Responsible AI", "AI Ethics"] },
+  { title: "Entrepreneurship & Innovation", issuer: "Ernst & Young Associates LLP", date: "30 Nov 2026", category: "Business & Innovation", skills: ["Entrepreneurship", "Innovation"], duration: "2 hours", certificateNo: "HL28S223IR011" },
+  { title: "AI for Career Readiness", issuer: "Ernst & Young Associates LLP", date: "30 Nov 2026", category: "Digital & AI", skills: ["AI Awareness", "Career Readiness"], duration: "2 hours", certificateNo: "QRSBZPRG5EEH8" }
 ];
 
 function SectionLabel({ children }: { children: React.ReactNode }) {
@@ -229,9 +231,9 @@ export default function Home() {
 
 
       <section className="certificates-section" id="certificates"><div className="section-wrap section-pad"><SectionLabel>07 / CERTIFICATIONS & LEARNING</SectionLabel>
-        <div className="section-heading-row"><div><h2>Learning that<br/><span className="serif-italic">keeps moving.</span></h2></div><div className="section-aside"><p>Course completions across business analysis, data analytics, productivity tools and emerging technologies.</p><span className="certificate-count">18 CERTIFICATES · 2 ISSUERS</span></div></div>
+        <div className="section-heading-row"><div><h2>Learning that<br/><span className="serif-italic">keeps moving.</span></h2></div><div className="section-aside"><p>Course completions across business analysis, data analytics, productivity tools and emerging technologies.</p><span className="certificate-count">20 CERTIFICATES · 2 ISSUERS</span></div></div>
         <div className="certificate-list">{certificates.map((c,i)=><article className="certificate-list-card" key={c.title}><span className="certificate-list-number">{String(i+1).padStart(2,"0")}</span><div className="certificate-list-main"><span>{c.category.toUpperCase()} · {c.issuer.toUpperCase()}</span><h3>{c.title}</h3><div className="certificate-list-skills">{c.skills.map(skill=><b key={skill}>{skill}</b>)}</div></div><time>{c.date}</time></article>)}</div>
-        <p className="certificate-note"><CheckCircle2 size={15}/> Certificate titles, issuers, dates and covered skills are transcribed from the uploaded certificates. Duplicate copies were consolidated.</p>
+        <p className="certificate-note"><CheckCircle2 size={15}/> Certificate titles, issuers, dates and durations are transcribed from the uploaded certificates. Skills are concise portfolio tags inferred from the course titles where the certificate does not list specific skills. Duplicate copies were consolidated.</p>
       </div></section>
 
       <section className="languages-band"><div className="section-wrap languages-inner"><div><span>COMMUNICATION</span><h3>Connecting across<br/><i>cultures and contexts.</i></h3></div><div className="language-items">{["English","Hindi","Punjabi"].map((l,i)=><div key={l}><span>0{i+1}</span><b>{l}</b><ArrowUpRight size={16}/></div>)}</div></div></section>
