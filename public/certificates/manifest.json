@@ -1,0 +1,226 @@
+{
+  "owner": "Ishpreet Kaur",
+  "total_unique_certificates": 20,
+  "issuers": [
+    "LinkedIn Learning",
+    "Ernst & Young Associates LLP"
+  ],
+  "certificates": [
+    {
+      "title": "Business Analysis Foundations: Strategy Analysis",
+      "issuer": "LinkedIn Learning",
+      "date": "10 Oct 2026",
+      "category": "Business Analysis",
+      "skills": [
+        "Strategic Analysis",
+        "Business Analysis"
+      ],
+      "file": "business-analysis-foundations-strategy-analysis.pdf"
+    },
+    {
+      "title": "Requirements Elicitation for Business Analysis: Stakeholder Conversations",
+      "issuer": "LinkedIn Learning",
+      "date": "10 Oct 2026",
+      "category": "Business Analysis",
+      "skills": [
+        "Requirements Gathering",
+        "Business Analysis",
+        "Stakeholder Engagement"
+      ],
+      "file": "requirements-elicitation-stakeholder-conversations.pdf"
+    },
+    {
+      "title": "Excel Essential Training (Microsoft 365)",
+      "issuer": "LinkedIn Learning",
+      "date": "10 Oct 2026",
+      "category": "Data & Analytics",
+      "skills": [
+        "Microsoft Excel",
+        "Microsoft Copilot"
+      ],
+      "file": "excel-essential-training-microsoft-365.pdf"
+    },
+    {
+      "title": "Excel 2016: Advanced Formulas and Functions",
+      "issuer": "LinkedIn Learning",
+      "date": "11 Oct 2026",
+      "category": "Data & Analytics",
+      "skills": [
+        "Microsoft Excel"
+      ],
+      "file": "excel-advanced-formulas-functions.pdf"
+    },
+    {
+      "title": "Statistics Foundations 1: The Basics",
+      "issuer": "LinkedIn Learning",
+      "date": "10 Oct 2026",
+      "category": "Data & Analytics",
+      "skills": [
+        "Statistics"
+      ],
+      "file": "statistics-foundations-the-basics.pdf"
+    },
+    {
+      "title": "Power BI Essential Training",
+      "issuer": "LinkedIn Learning",
+      "date": "11 Oct 2026",
+      "category": "Data & Analytics",
+      "skills": [
+        "Business Intelligence",
+        "Microsoft Power BI"
+      ],
+      "file": "power-bi-essential-training.pdf"
+    },
+    {
+      "title": "Power BI Data Visualization and Dashboard Tips, Tricks, and Techniques",
+      "issuer": "LinkedIn Learning",
+      "date": "12 Oct 2026",
+      "category": "Data & Analytics",
+      "skills": [
+        "Dashboards",
+        "Data Visualization",
+        "Microsoft Power BI"
+      ],
+      "file": "power-bi-data-visualization-dashboard-techniques.pdf"
+    },
+    {
+      "title": "Introduction to Python: Learn How to Program Today with Python by Pearson",
+      "issuer": "LinkedIn Learning",
+      "date": "12 Oct 2026",
+      "category": "Data & Analytics",
+      "skills": [
+        "Programming",
+        "Python"
+      ],
+      "file": "introduction-to-python-pearson.pdf"
+    },
+    {
+      "title": "Python Data Analysis",
+      "issuer": "LinkedIn Learning",
+      "date": "12 Oct 2026",
+      "category": "Data & Analytics",
+      "skills": [
+        "Data Analysis",
+        "Statistical Data Analysis",
+        "Python"
+      ],
+      "file": "python-data-analysis.pdf"
+    },
+    {
+      "title": "Information & Media Literacy",
+      "issuer": "Ernst & Young Associates LLP",
+      "date": "29 Nov 2026",
+      "category": "Digital & AI",
+      "skills": [
+        "Information Literacy",
+        "Media Literacy"
+      ],
+      "file": "information-media-literacy.pdf"
+    },
+    {
+      "title": "AI Powered Cybersecurity",
+      "issuer": "Ernst & Young Associates LLP",
+      "date": "28 Nov 2026",
+      "category": "Digital & AI",
+      "skills": [
+        "AI Awareness",
+        "Cybersecurity"
+      ],
+      "file": "ai-powered-cybersecurity.pdf"
+    },
+    {
+      "title": "Design Thinking & UX/UI Fundamentals",
+      "issuer": "Ernst & Young Associates LLP",
+      "date": "29 Nov 2026",
+      "category": "Digital & AI",
+      "skills": [
+        "Design Thinking",
+        "UX/UI Fundamentals"
+      ],
+      "file": "design-thinking-ux-ui-fundamentals.pdf"
+    },
+    {
+      "title": "Agentic AI",
+      "issuer": "Ernst & Young Associates LLP",
+      "date": "29 Nov 2026",
+      "category": "Digital & AI",
+      "skills": [
+        "Agentic AI"
+      ],
+      "file": "agentic-ai.pdf"
+    },
+    {
+      "title": "AI in Creativity",
+      "issuer": "Ernst & Young Associates LLP",
+      "date": "28 Nov 2026",
+      "category": "Digital & AI",
+      "skills": [
+        "AI Creativity"
+      ],
+      "file": "ai-in-creativity.pdf"
+    },
+    {
+      "title": "AI for Productivity",
+      "issuer": "Ernst & Young Associates LLP",
+      "date": "27 Nov 2026",
+      "category": "Digital & AI",
+      "skills": [
+        "AI Productivity"
+      ],
+      "file": "ai-for-productivity.pdf"
+    },
+    {
+      "title": "Prompt Engineering for Study and Work",
+      "issuer": "Ernst & Young Associates LLP",
+      "date": "27 Nov 2026",
+      "category": "Digital & AI",
+      "skills": [
+        "Prompt Engineering"
+      ],
+      "file": "prompt-engineering-study-work.pdf"
+    },
+    {
+      "title": "AI in Spreadsheets",
+      "issuer": "Ernst & Young Associates LLP",
+      "date": "27 Nov 2026",
+      "category": "Digital & AI",
+      "skills": [
+        "AI in Spreadsheets"
+      ],
+      "file": "ai-in-spreadsheets.pdf"
+    },
+    {
+      "title": "Responsible AI and Ethics",
+      "issuer": "Ernst & Young Associates LLP",
+      "date": "30 Nov 2026",
+      "category": "Digital & AI",
+      "skills": [
+        "Responsible AI",
+        "AI Ethics"
+      ],
+      "file": "responsible-ai-ethics.pdf"
+    },
+    {
+      "title": "Entrepreneurship & Innovation",
+      "issuer": "Ernst & Young Associates LLP",
+      "date": "30 Nov 2026",
+      "category": "Business Analysis",
+      "skills": [
+        "Entrepreneurship",
+        "Innovation"
+      ],
+      "file": "entrepreneurship-innovation.pdf"
+    },
+    {
+      "title": "AI for Career Readiness",
+      "issuer": "Ernst & Young Associates LLP",
+      "date": "30 Nov 2026",
+      "category": "Digital & AI",
+      "skills": [
+        "Artificial Intelligence",
+        "Career Readiness"
+      ],
+      "file": "ai-for-career-readiness.pdf"
+    }
+  ]
+}
