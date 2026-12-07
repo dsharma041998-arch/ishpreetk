@@ -32,3 +32,6 @@
 @media(max-width:640px){.portrait-placeholder.portrait-photo{width:min(78vw,260px);height:310px;margin:26px auto 0;}}
 
 .portrait-photo img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center 34%;border-radius:4px;display:block}.portrait-photo .portrait-ring{z-index:2;pointer-events:none;opacity:.35}.portrait-photo>span{position:absolute;z-index:3;bottom:0;left:0;right:0;margin:0;padding:10px 6px;background:linear-gradient(transparent,#17191f9c);color:#fff;font-size:8px;letter-spacing:.12em}.certificate-download{display:inline-flex;align-items:center;gap:7px;margin-top:13px;padding:8px 11px;border:1px solid var(--line);border-radius:7px;color:var(--blue);font-size:10px;font-weight:700;letter-spacing:.02em;transition:background .2s,border-color .2s}.certificate-download:hover{background:var(--soft);border-color:var(--blue)}
+
+.core-photo{position:relative;z-index:1;width:142px;height:142px;object-fit:cover;object-position:center 28%;border-radius:50%;border:5px solid #ffffffd9;box-shadow:0 10px 34px #536bda30;}
+@media(max-width:760px){.core-photo{width:132px;height:132px;}}
