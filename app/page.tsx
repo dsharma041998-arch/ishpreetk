@@ -144,7 +144,7 @@ export default function Home() {
         </div>
         <div className="hero-visual">
           <div className="visual-orbit orbit-a"/><div className="visual-orbit orbit-b"/><div className="visual-orbit orbit-c"/>
-          <div className="visual-core"><div className="core-grid"/><div className="core-initials">IK</div><div className="core-caption">PEOPLE <span>×</span> PROCESS <span>×</span> INSIGHT</div></div>
+          <div className="visual-core"><div className="core-grid"/><img className="core-photo" src="/ishpreet-profile-2026.jpg" alt="Ishpreet Kaur" /><div className="core-caption">PEOPLE <span>×</span> PROCESS <span>×</span> INSIGHT</div></div>
           <div className="float-chip chip-one"><Activity size={15}/><span>Experience intelligence<small>Human-centred thinking</small></span></div>
           <div className="float-chip chip-two"><BarChart3 size={15}/><span>Analytical mindset<small>Learning through data</small></span></div>
           <div className="float-chip chip-three"><Compass size={15}/><span>Operational clarity<small>From request to resolution</small></span></div>
