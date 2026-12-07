@@ -50,26 +50,26 @@ const caseStudies = [
 
 
 const certificates = [
-  { title: "Business Analysis Foundations: Strategy Analysis", issuer: "LinkedIn Learning", date: "10 Oct 2026", category: "Business Analysis", skills: ["Strategic Analysis", "Business Analysis"] },
-  { title: "Requirements Elicitation for Business Analysis: Stakeholder Conversations", issuer: "LinkedIn Learning", date: "10 Oct 2026", category: "Business Analysis", skills: ["Requirements Gathering", "Business Analysis", "Stakeholder Engagement"] },
-  { title: "Excel Essential Training (Microsoft 365)", issuer: "LinkedIn Learning", date: "10 Oct 2026", category: "Data & Analytics", skills: ["Microsoft Excel", "Microsoft Copilot"] },
-  { title: "Excel 2016: Advanced Formulas and Functions", issuer: "LinkedIn Learning", date: "11 Oct 2026", category: "Data & Analytics", skills: ["Microsoft Excel"] },
-  { title: "Statistics Foundations 1: The Basics", issuer: "LinkedIn Learning", date: "10 Oct 2026", category: "Data & Analytics", skills: ["Statistics"] },
-  { title: "Power BI Essential Training", issuer: "LinkedIn Learning", date: "11 Oct 2026", category: "Data & Analytics", skills: ["Business Intelligence", "Microsoft Power BI"] },
-  { title: "Power BI Data Visualization and Dashboard Tips, Tricks, and Techniques", issuer: "LinkedIn Learning", date: "12 Oct 2026", category: "Data & Analytics", skills: ["Dashboards", "Data Visualization", "Microsoft Power BI"] },
-  { title: "Introduction to Python: Learn How to Program Today with Python by Pearson", issuer: "LinkedIn Learning", date: "12 Oct 2026", category: "Data & Analytics", skills: ["Programming", "Python"] },
-  { title: "Python Data Analysis", issuer: "LinkedIn Learning", date: "12 Oct 2026", category: "Data & Analytics", skills: ["Data Analysis", "Statistical Data Analysis", "Python"] },
-  { title: "Information & Media Literacy", issuer: "Ernst & Young Associates LLP", date: "29 Nov 2026", category: "Digital & AI", skills: ["Information Literacy", "Media Literacy"] },
-  { title: "AI Powered Cybersecurity", issuer: "Ernst & Young Associates LLP", date: "28 Nov 2026", category: "Digital & AI", skills: ["AI Awareness", "Cybersecurity"] },
-  { title: "Design Thinking & UX/UI Fundamentals", issuer: "Ernst & Young Associates LLP", date: "29 Nov 2026", category: "Digital & AI", skills: ["Design Thinking", "UX/UI Fundamentals"] },
-  { title: "Agentic AI", issuer: "Ernst & Young Associates LLP", date: "29 Nov 2026", category: "Digital & AI", skills: ["Agentic AI"] },
-  { title: "AI in Creativity", issuer: "Ernst & Young Associates LLP", date: "28 Nov 2026", category: "Digital & AI", skills: ["AI Creativity"] },
-  { title: "AI for Productivity", issuer: "Ernst & Young Associates LLP", date: "27 Nov 2026", category: "Digital & AI", skills: ["AI Productivity"] },
-  { title: "Prompt Engineering for Study and Work", issuer: "Ernst & Young Associates LLP", date: "27 Nov 2026", category: "Digital & AI", skills: ["Prompt Engineering"] },
-  { title: "AI in Spreadsheets", issuer: "Ernst & Young Associates LLP", date: "27 Nov 2026", category: "Digital & AI", skills: ["AI in Spreadsheets"] },
-  { title: "Responsible AI and Ethics", issuer: "Ernst & Young Associates LLP", date: "30 Nov 2026", category: "Digital & AI", skills: ["Responsible AI", "AI Ethics"] },
-  { title: "Entrepreneurship & Innovation", issuer: "Ernst & Young Associates LLP", date: "30 Nov 2026", category: "Business & Innovation", skills: ["Entrepreneurship", "Innovation"], duration: "2 hours", certificateNo: "HL28S223IR011" },
-  { title: "AI for Career Readiness", issuer: "Ernst & Young Associates LLP", date: "30 Nov 2026", category: "Digital & AI", skills: ["AI Awareness", "Career Readiness"], duration: "2 hours", certificateNo: "QRSBZPRG5EEH8" }
+  { title: "Business Analysis Foundations: Strategy Analysis", issuer: "LinkedIn Learning", date: "10 Oct 2026", category: "Business Analysis", skills: ["Strategic Analysis", "Business Analysis"], file: "business-analysis-foundations-strategy-analysis.pdf" },
+  { title: "Requirements Elicitation for Business Analysis: Stakeholder Conversations", issuer: "LinkedIn Learning", date: "10 Oct 2026", category: "Business Analysis", skills: ["Requirements Gathering", "Business Analysis", "Stakeholder Engagement"], file: "requirements-elicitation-stakeholder-conversations.pdf" },
+  { title: "Excel Essential Training (Microsoft 365)", issuer: "LinkedIn Learning", date: "10 Oct 2026", category: "Data & Analytics", skills: ["Microsoft Excel", "Microsoft Copilot"], file: "excel-essential-training-microsoft-365.pdf" },
+  { title: "Excel 2016: Advanced Formulas and Functions", issuer: "LinkedIn Learning", date: "11 Oct 2026", category: "Data & Analytics", skills: ["Microsoft Excel"], file: "excel-advanced-formulas-functions.pdf" },
+  { title: "Statistics Foundations 1: The Basics", issuer: "LinkedIn Learning", date: "10 Oct 2026", category: "Data & Analytics", skills: ["Statistics"], file: "statistics-foundations-the-basics.pdf" },
+  { title: "Power BI Essential Training", issuer: "LinkedIn Learning", date: "11 Oct 2026", category: "Data & Analytics", skills: ["Business Intelligence", "Microsoft Power BI"], file: "power-bi-essential-training.pdf" },
+  { title: "Power BI Data Visualization and Dashboard Tips, Tricks, and Techniques", issuer: "LinkedIn Learning", date: "12 Oct 2026", category: "Data & Analytics", skills: ["Dashboards", "Data Visualization", "Microsoft Power BI"], file: "power-bi-data-visualization-dashboard-techniques.pdf" },
+  { title: "Introduction to Python: Learn How to Program Today with Python by Pearson", issuer: "LinkedIn Learning", date: "12 Oct 2026", category: "Data & Analytics", skills: ["Programming", "Python"], file: "introduction-to-python-pearson.pdf" },
+  { title: "Python Data Analysis", issuer: "LinkedIn Learning", date: "12 Oct 2026", category: "Data & Analytics", skills: ["Data Analysis", "Statistical Data Analysis", "Python"], file: "python-data-analysis.pdf" },
+  { title: "Information & Media Literacy", issuer: "Ernst & Young Associates LLP", date: "29 Nov 2026", category: "Digital & AI", skills: ["Information Literacy", "Media Literacy"], file: "information-media-literacy.pdf" },
+  { title: "AI Powered Cybersecurity", issuer: "Ernst & Young Associates LLP", date: "28 Nov 2026", category: "Digital & AI", skills: ["AI Awareness", "Cybersecurity"], file: "ai-powered-cybersecurity.pdf" },
+  { title: "Design Thinking & UX/UI Fundamentals", issuer: "Ernst & Young Associates LLP", date: "29 Nov 2026", category: "Digital & AI", skills: ["Design Thinking", "UX/UI Fundamentals"], file: "design-thinking-ux-ui-fundamentals.pdf" },
+  { title: "Agentic AI", issuer: "Ernst & Young Associates LLP", date: "29 Nov 2026", category: "Digital & AI", skills: ["Agentic AI"], file: "agentic-ai.pdf" },
+  { title: "AI in Creativity", issuer: "Ernst & Young Associates LLP", date: "28 Nov 2026", category: "Digital & AI", skills: ["AI Creativity"], file: "ai-in-creativity.pdf" },
+  { title: "AI for Productivity", issuer: "Ernst & Young Associates LLP", date: "27 Nov 2026", category: "Digital & AI", skills: ["AI Productivity"], file: "ai-for-productivity.pdf" },
+  { title: "Prompt Engineering for Study and Work", issuer: "Ernst & Young Associates LLP", date: "27 Nov 2026", category: "Digital & AI", skills: ["Prompt Engineering"], file: "prompt-engineering-study-work.pdf" },
+  { title: "AI in Spreadsheets", issuer: "Ernst & Young Associates LLP", date: "27 Nov 2026", category: "Digital & AI", skills: ["AI in Spreadsheets"], file: "ai-in-spreadsheets.pdf" },
+  { title: "Responsible AI and Ethics", issuer: "Ernst & Young Associates LLP", date: "30 Nov 2026", category: "Digital & AI", skills: ["Responsible AI", "AI Ethics"], file: "responsible-ai-ethics.pdf" },
+  { title: "Entrepreneurship & Innovation", issuer: "Ernst & Young Associates LLP", date: "30 Nov 2026", category: "Business & Innovation", skills: ["Entrepreneurship", "Innovation"], duration: "2 hours", certificateNo: "HL28S223IR011", file: "entrepreneurship-innovation.pdf" },
+  { title: "AI for Career Readiness", issuer: "Ernst & Young Associates LLP", date: "30 Nov 2026", category: "Digital & AI", skills: ["AI Awareness", "Career Readiness"], duration: "2 hours", certificateNo: "QRSBZPRG5EEH8", file: "ai-for-career-readiness.pdf" }
 ];
 
 function SectionLabel({ children }: { children: React.ReactNode }) {
@@ -160,7 +160,7 @@ export default function Home() {
       <section className="section-wrap section-pad" id="about">
         <SectionLabel>01 / ABOUT</SectionLabel>
         <div className="about-grid">
-          <Reveal><div className="about-heading"><h2>Beyond customer service.<br/><span className="serif-italic">Into business intelligence.</span></h2><div className="portrait-placeholder portrait-photo"><div className="portrait-ring"/><img src="/ishpreet-portrait.svg" alt="Ishpreet Kaur professional portrait" /><span>ISHPreet KAUR · PROFESSIONAL PROFILE</span></div></div></Reveal>
+          <Reveal><div className="about-heading"><h2>Beyond customer service.<br/><span className="serif-italic">Into business intelligence.</span></h2><div className="portrait-placeholder portrait-photo"><div className="portrait-ring"/><img src="/ishpreet-portrait.jpg" alt="Ishpreet Kaur professional portrait" /><span>ISHPreet KAUR · PROFESSIONAL PROFILE</span></div></div></Reveal>
           <Reveal delay={.12}><div className="about-content"><p className="large-copy">I’m Ishpreet Kaur, an MBA student specializing in Business Analytics with more than three years of experience in customer experience and premium travel operations.</p><p>My professional journey has given me practical exposure to customer relationship management, operational coordination, complex case handling, and stakeholder communication.</p><p>As I continue developing my analytical capabilities, I am particularly interested in understanding how business intelligence and data-driven decision-making can improve customer experiences and operational performance.</p><p>I believe that strong business outcomes begin with understanding people, processes, and possibilities.</p>
             <div className="interest-list"><span>AREAS OF INTEREST</span>{["Business Analytics","Customer Experience","Business Intelligence","Operations Management","Process Improvement","Business Strategy"].map(x=><b key={x}>{x}<ArrowUpRight size={13}/></b>)}</div>
           </div></Reveal>
@@ -232,7 +232,7 @@ export default function Home() {
 
       <section className="certificates-section" id="certificates"><div className="section-wrap section-pad"><SectionLabel>07 / CERTIFICATIONS & LEARNING</SectionLabel>
         <div className="section-heading-row"><div><h2>Learning that<br/><span className="serif-italic">keeps moving.</span></h2></div><div className="section-aside"><p>Course completions across business analysis, data analytics, productivity tools and emerging technologies.</p><span className="certificate-count">20 CERTIFICATES · 2 ISSUERS</span></div></div>
-        <div className="certificate-list">{certificates.map((c,i)=><article className="certificate-list-card" key={c.title}><span className="certificate-list-number">{String(i+1).padStart(2,"0")}</span><div className="certificate-list-main"><span>{c.category.toUpperCase()} · {c.issuer.toUpperCase()}</span><h3>{c.title}</h3><div className="certificate-list-skills">{c.skills.map(skill=><b key={skill}>{skill}</b>)}</div></div><time>{c.date}</time></article>)}</div>
+        <div className="certificate-list">{certificates.map((c,i)=><article className="certificate-list-card" key={c.title}><span className="certificate-list-number">{String(i+1).padStart(2,"0")}</span><div className="certificate-list-main"><span>{c.category.toUpperCase()} · {c.issuer.toUpperCase()}</span><h3>{c.title}</h3><div className="certificate-list-skills">{c.skills.map(skill=><b key={skill}>{skill}</b>)}</div><a className="certificate-download" href={`/certificates/${c.file}`} download><Download size={14}/> Download certificate <ArrowUpRight size={13}/></a></div><time>{c.date}</time></article>)}</div>
         <p className="certificate-note"><CheckCircle2 size={15}/> Certificate titles, issuers, dates and durations are transcribed from the uploaded certificates. Skills are concise portfolio tags inferred from the course titles where the certificate does not list specific skills. Duplicate copies were consolidated.</p>
       </div></section>
 

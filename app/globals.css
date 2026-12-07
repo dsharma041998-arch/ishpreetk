@@ -30,3 +30,5 @@
 .portrait-photo .portrait-ring{z-index:0;pointer-events:none;}
 .portrait-photo>span{position:absolute;z-index:2;bottom:0;left:0;right:0;margin:0;padding:11px 8px;background:linear-gradient(transparent,#17191fbb);color:#fff;font-size:8px;letter-spacing:.12em;text-align:center;}
 @media(max-width:640px){.portrait-placeholder.portrait-photo{width:min(78vw,260px);height:310px;margin:26px auto 0;}}
+
+.portrait-photo img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center 34%;border-radius:4px;display:block}.portrait-photo .portrait-ring{z-index:2;pointer-events:none;opacity:.35}.portrait-photo>span{position:absolute;z-index:3;bottom:0;left:0;right:0;margin:0;padding:10px 6px;background:linear-gradient(transparent,#17191f9c);color:#fff;font-size:8px;letter-spacing:.12em}.certificate-download{display:inline-flex;align-items:center;gap:7px;margin-top:13px;padding:8px 11px;border:1px solid var(--line);border-radius:7px;color:var(--blue);font-size:10px;font-weight:700;letter-spacing:.02em;transition:background .2s,border-color .2s}.certificate-download:hover{background:var(--soft);border-color:var(--blue)}
